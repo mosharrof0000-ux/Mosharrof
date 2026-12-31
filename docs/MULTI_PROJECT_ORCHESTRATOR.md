@@ -30,8 +30,8 @@ resolved by the repository owner before that worker can produce useful work.
 
 ## Commands
 ```bash
-python3 scripts/automation/multi_project_orchestrator.py validate
-python3 scripts/automation/multi_project_orchestrator.py plan
+python3 .github/automation/multi_project_orchestrator.py validate
+python3 .github/automation/multi_project_orchestrator.py plan
 python3 -m unittest discover -s tests -p 'test_multi_project_orchestrator.py' -v
 ```
 
