@@ -33,5 +33,6 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          python3 scripts/automation/multi_project_orchestrator.py validate --registry .github/automation/project-workers.json
           bash -n scripts/automation/dispatch_registered_workers.sh
           bash scripts/automation/dispatch_registered_workers.sh .github/automation/project-workers.json
