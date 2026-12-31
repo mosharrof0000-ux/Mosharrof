@@ -32,7 +32,7 @@ resolved by the repository owner before that worker can produce useful work.
 ```bash
 python3 scripts/automation/multi_project_orchestrator.py validate
 python3 scripts/automation/multi_project_orchestrator.py plan
-python3 -m unittest tests.test_multi_project_orchestrator -v
+python3 -m unittest discover -s tests -p 'test_multi_project_orchestrator.py' -v
 ```
 
 The 15-minute schedule only takes effect for code merged into the default branch.
